@@ -29,7 +29,9 @@ The redirect logic accepted attacker-controlled input directly:
 // Vulnerable pattern
 function handleRedirect(url) {
   return redirect(url); // ❌ No validation
-}⚠️ Security Impact (Chained Attacks)
+}
+
+⚠️ Security Impact (Chained Attacks)
 
 Although an open redirect alone is sometimes classified as low risk, its real-world
 impact becomes significant when combined with social engineering and trusted-domain abuse.
